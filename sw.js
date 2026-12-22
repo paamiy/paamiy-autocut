@@ -12,7 +12,7 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET" || !request.url.startsWith(self.registration.scope)) return;
   event.respondWith(
-    fetch(request)
+    fetch(request.mode === "navigate" ? new Request(request.url, { cache: "no-cache" }) : request)
       .then((response) => {
         if (response.ok) {
           const copy = response.clone();
