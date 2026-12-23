@@ -11,3 +11,7 @@ Buka di Chrome atau Edge terbaru di laptop: https://paamiy.github.io/paamiy-auto
 5. **Ekspor:** simpan sebagai MP4 dalam satu atau beberapa ukuran.
 
 Folder `asr` berisi pengenal suara untuk subtitle, memakai Transformers.js dan model Whisper small.
+
+## Versi Windows tanpa instal
+
+Unduh [Autocut-Paamiy.exe](https://github.com/paamiy/paamiy-autocut/raw/main/unduh/Autocut-Paamiy.exe), lalu klik dua kali. Butuh Windows 10 atau 11 (64-bit) dengan Chrome atau Edge. Internet hanya diperlukan sekali, saat subtitle otomatis pertama kali dibuat.
